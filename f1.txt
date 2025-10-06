@@ -1,4 +1,0 @@
-HEAD
-f1 is modified in master
-f1 modified in first-branch 
-first-branch
